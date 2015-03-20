@@ -1,5 +1,6 @@
 ###v0.2 (2015-03-20)
 
+* [ADD] `CopyActiveDocumentDirectoryAction` and `CopyActiveDocumentFilePathAction` generate notification center alerts on execution (experimental - may end up being too spammy) 
 * [ADD] `OpenActiveDocumentDirectoryInTerminalAction`
 * [ADD] `CopyActiveDocumentDirectoryAction`
 * [ADD] `CopyActiveDocumentFilePathAction`
