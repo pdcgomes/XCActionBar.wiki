@@ -1,3 +1,8 @@
+### next release
+
+- ...
+- [x] `XCSurroundLineWithTextSnippetAction` apply a pasteboard snippet to each line of the selection
+
 ###v0.2 (2015-03-20)
 
 * [ADD] `CopyActiveDocumentDirectoryAction` and `CopyActiveDocumentFilePathAction` generate notification center alerts on execution (experimental - may end up being too spammy) 
