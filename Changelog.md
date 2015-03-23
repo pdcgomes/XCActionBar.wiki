@@ -1,6 +1,6 @@
 ### next release
 
-- maybe some other stuff currently in __flux__ :)
+- [ ] maybe some other stuff currently in __flux__ :)
 - [ ] split/join lines with optional configurable separator (spaces by default)
 - [ ] actions supporting additional input arguments (example: duplicate line `n` times where `n` is a user defined value
 - [ ] revamped UI (work in progress by @tonyarnold)
