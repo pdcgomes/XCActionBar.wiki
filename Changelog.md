@@ -1,6 +1,7 @@
 ### next release
 
-- ...
+- more to be announced
+- [] revamped UI (work in progress by @tonyarnold)
 - [x] `XCSurroundLineWithTextSnippetAction` apply a pasteboard snippet to each line of the selection
 
 ###v0.2 (2015-03-20)
