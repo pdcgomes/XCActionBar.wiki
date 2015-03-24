@@ -4,7 +4,8 @@
 - [ ] split/join lines with optional configurable separator (spaces by default)
 - [ ] actions supporting additional input arguments (example: duplicate line `n` times where `n` is a user defined value
 - [ ] revamped UI (work in progress by @tonyarnold)
-- [x] Keyboard driven non-contiguous selections -- SaveSelection; LoadSelection; ClearSelection can be used to mark non-contiguous blocks of text which can then be selected and operated on with other actions
+- [x] Keyboard driven non-contiguous selections  
+`SaveSelection` `LoadSelection` and `ClearSelection` can be used to mark/unmark non-contiguous blocks of text which can then be selected and operated on with other actions that operate on text
 - [x] `XCSurroundLineWithTextSnippetAction` apply a pasteboard snippet to each line of the selection
 
 
