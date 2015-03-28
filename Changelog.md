@@ -8,7 +8,7 @@
 - [x] Keyboard driven non-contiguous selections  
 `SaveSelection` `LoadSelection` and `ClearSelection` can be used to mark/unmark non-contiguous blocks of text which can then be selected and operated on with other actions that operate on text
 - [x] `XCSurroundLineWithTextSnippetAction` apply a pasteboard snippet to each line of the selection
-
+- [x] `XCAddPrefixToTextAction` and `XCAddSuffixToTextAction` applies a prefix/suffix to the text selection (supports multiple non-contiguous selections, applying the substitution to each one of them)
 
 ###v0.2 (2015-03-20)
 
