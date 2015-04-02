@@ -3,7 +3,7 @@
 - [ ] maybe some other stuff currently in _flux_ :)
 - [ ] revamped UI (work in progress by @tonyarnold)
 - [ ] split/join lines with optional configurable separator (spaces by default)
-- [ ] actions supporting additional input arguments (example: duplicate line `n` times where `n` is a user defined value
+- [x] actions supporting additional input arguments (example: duplicate line `n` times where `n` is a user defined value
 - [x] Keyboard driven column mode selection (__experimental__)  
 - [x] Keyboard driven non-contiguous selections  
 `SaveSelection` `LoadSelection` and `ClearSelection` can be used to mark/unmark non-contiguous blocks of text which can then be selected and operated on with other actions that operate on text
