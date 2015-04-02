@@ -12,16 +12,16 @@
 
 ###v0.2 (2015-03-20)
 
-* [ADD] `CopyActiveDocumentDirectoryAction` and `CopyActiveDocumentFilePathAction` generate notification center alerts on execution (experimental - may end up being too spammy) 
-* [ADD] `OpenActiveDocumentDirectoryInTerminalAction`
-* [ADD] `CopyActiveDocumentDirectoryAction`
-* [ADD] `CopyActiveDocumentFilePathAction`
-* [ADD] `TrimWhitespaceAction`
-* [ADD] `DeleteBlankLinesAction`
-* [ADD] `SurroundWith` NSString with format template `[NSString stringWithFormat:...]` template
-* [ADD] `SurroundWith` code block template `/* ... *`
-* [ADD] Special hotkey support to present/dismiss the action bar (double press `CMD`)
-* [ADD] Special hotkey support to repeat the last action (double press `ALT`)
+- [x] `CopyActiveDocumentDirectoryAction` and `CopyActiveDocumentFilePathAction` generate notification center alerts on execution (experimental - may end up being too spammy) 
+- [x] `OpenActiveDocumentDirectoryInTerminalAction`
+- [x] `CopyActiveDocumentDirectoryAction`
+- [x] `CopyActiveDocumentFilePathAction`
+- [x] `TrimWhitespaceAction`
+- [x] `DeleteBlankLinesAction`
+- [x] `SurroundWith` NSString with format template `[NSString stringWithFormat:...]` template
+- [x] `SurroundWith` code block template `/* ... *`
+- [x] Special hotkey support to present/dismiss the action bar (double press `CMD`)
+- [x] Special hotkey support to repeat the last action (double press `ALT`)
 
 * [FIX] Window positioning issues
 
