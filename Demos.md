@@ -1,5 +1,8 @@
 ###XCActionBar in action demos:
 
+Actions with user-defined input (hit `tab` to specify the action's arguments)
+![image](https://raw.githubusercontent.com/pdcgomes/XCActionBar/master/Documentation/Demos/demo-actions-with-user-defined-arguments.gif)
+
 Column mode selection + saved selections + add prefix to selection
 ![image](https://raw.githubusercontent.com/pdcgomes/XCActionBar/master/Documentation/Demos/demo-column-selection-and-prefix.gif)
 
