@@ -1,6 +1,6 @@
 ###XCActionBar in action demos:
 
-Move Selection to current location
+Move selection to current location
 ![image](https://raw.githubusercontent.com/pdcgomes/XCActionBar/master/Documentation/Demos/demo-move-selection-here.gif)
 
 Actions with user-defined input (hit `tab` to specify the action's arguments)
