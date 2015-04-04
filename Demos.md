@@ -1,5 +1,8 @@
 ###XCActionBar in action demos:
 
+Smarter Code Snippets
+![image](https://raw.githubusercontent.com/pdcgomes/XCActionBar/master/Documentation/Demos/demo-smarter-code-snippets.gif)
+
 Move selection to current location
 ![image](https://raw.githubusercontent.com/pdcgomes/XCActionBar/master/Documentation/Demos/demo-move-selection-here.gif)
 
