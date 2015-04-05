@@ -1,5 +1,8 @@
 ###XCActionBar in action demos:
 
+Split into lines / Join lines
+![image](https://raw.githubusercontent.com/pdcgomes/XCActionBar/master/Documentation/Demos/demo-join-and-split-lines.gif)
+
 Smarter Code Snippets
 ![image](https://raw.githubusercontent.com/pdcgomes/XCActionBar/master/Documentation/Demos/demo-smarter-code-snippets.gif)
 
